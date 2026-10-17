@@ -1,0 +1,1 @@
+[yovoice](https://github.com/leemysw/yovoice) · [官网 Website](https://yovoice.leemysw.com) · [下载 Releases](https://github.com/leemysw/yovoice/releases) · [反馈问题 Issues](https://github.com/leemysw/yovoice/issues) · 本 Wiki 可能落后于最新版本，以应用内实际界面为准 · This wiki may lag behind the latest release.
