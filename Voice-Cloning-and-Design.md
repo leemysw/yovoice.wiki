@@ -28,7 +28,7 @@ The “transcript” is what is actually said in the reference audio. It must ma
 
 | Model | What it needs | Notes |
 | --- | --- | --- |
-| IndexTTS 2.0 / 2.5 | Reference audio | Finest emotion control; see [[Speech Generation|Speech-Generation]] |
+| IndexTTS 2.0 / 2.5 | Reference audio | Finest emotion control; see [Speech Generation](Speech-Generation) |
 | VoxCPM2 · Voice clone | Reference audio | Clones the voice; style guidance can be added |
 | VoxCPM2 · Fine clone | Reference audio + transcript | Keeps the reference's delivery and more detail; no style guidance |
 | Qwen3-TTS Base | Reference audio, transcript optional | An accurate transcript gives better results |
