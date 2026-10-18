@@ -19,6 +19,7 @@ Open Settings › AI services:
 | Kimi Code, Zhipu GLM Coding Plan, Bailian Token Plan, MiniMax Token Plan, Volcengine Ark Coding Plan | Coding plans; they need a plan-specific key and use a different endpoint from the pay-as-you-go API |
 | OrcaRouter | No key to copy: click “Connect OrcaRouter for free”, sign in and approve in your browser. Free models are used by default |
 | Ollama, LM Studio | Models running on your computer; usually no key needed |
+| ChatGPT (Codex) (coming in the next release) | Use your ChatGPT subscription: install the official [Codex CLI](https://github.com/openai/codex), click “Sign in with ChatGPT” in Settings, finish in the browser, then click “Check”. yovoice never reads or stores your sign-in; requests take a few seconds longer than API calls and count toward your subscription usage |
 | Custom | Any service compatible with the OpenAI Chat Completions, OpenAI Responses or Anthropic Messages protocol |
 
 Enter a model name, or click “Sync model list” and pick one. Click “Add service” to save, then “Test” to check that the endpoint, key and model work. A saved key can be changed with “Replace key” or removed with “Clear key”.
@@ -53,6 +54,7 @@ Full details: [AI services reference](https://github.com/leemysw/yovoice/blob/ma
 Once you turn it on in Settings › General › Local API, yovoice serves HTTP and MCP endpoints at `http://127.0.0.1:8080` (the port can be changed, 1024–65535). The setting is remembered, so it turns on automatically next time the app starts.
 
 - The HTTP API is at `/v1` and MCP at `/mcp`.
+- Interactive API docs (coming in the next release): open `http://127.0.0.1:8080/docs/` in a browser to browse every endpoint; enter your access token to try calls right there.
 - Send the header `Authorization: Bearer <access token>`. Copy the token from the settings page; after a reset, the old token stops working immediately.
 - It listens only on `127.0.0.1`, so other devices on your network can't reach it.
 - It shares the inference engine with the desktop app: while the app is generating or downloading, generation and upload requests return 409 (busy) — just retry later. Queries for status, models and voices are not affected.

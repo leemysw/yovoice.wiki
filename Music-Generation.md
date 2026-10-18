@@ -31,6 +31,18 @@ city pop, warm synths, chill, female vocals
 
 Not sure where to start? Click “Try an example”. With [[AI services|AI-Services-and-Local-API]] configured, you can also let AI write it: describe the song in one sentence in the input bar at the top of the editor and click “Write”. AI writes the style and lyrics in the background (and gives the project a title if you haven't renamed it yet). Then click “Apply” to replace the current content, or “Discard”. With “Instrumental” selected, AI writes only the style and sections.
 
+## YuE2 melody score and covers (coming in the next release)
+
+With YuE2, a “Melody score” section appears under the lyrics, so you can settle the tune before generating the whole song:
+
+1. Once the style and lyrics are filled in, click “Write melody score”: YuE2 writes the vocal melody and chords for your lyrics (no singing yet).
+2. Review and edit it in the “Tracks” or “ABC” view: change the tempo, “Keep melody only”, “Import .abc”, or — with an [[AI service|AI-Services-and-Local-API]] set up — describe a change in one sentence and click “Edit score”; changed bars are highlighted.
+3. Click “Generate from score”: “with chords” follows the score closely; “melody only” keeps the tune and arranges the accompaniment freely.
+
+**Covers**: in the melody score, click “Extract from a song” and pick a song up to 10 minutes long. yovoice transcribes its melody (dropping the original chords), and YuE2 re-sings it in your style with your lyrics. This needs the SheetSage2 model from Settings › Models.
+
+Each version keeps the score it used, and “Reuse this take's style and lyrics” restores it too.
+
 ## Advanced settings
 
 - Duration: quick options are Auto, 0:30, 1:00, 2:00, 3:00, or enter an exact value of 10–300 seconds.
@@ -46,10 +58,11 @@ Click “Now playing” on the player, or the record icon of a version in the ve
 - yovoice **automatically places** each lyric line based on where vocals occur in the audio. If no vocals are detected, it estimates from the song's length.
 - For more precise placement, click “Sync lyrics”: press `↓` or Enter, or click “Next line”, as each line starts being sung. Press Backspace to undo the last line, or “Cancel sync”. The sync is saved with the version, and you can “Sync again” or “Clear sync”.
 - Click a lyric line to play from that line.
+- “Export lyrics (LRC)” (coming in the next release): save the lyrics with their timings as an LRC file — using your calibration, the vocal-based placement or the estimate — ready for any music player.
 - Space plays / pauses; ← / → rewinds / fast-forwards.
 
 ## Versions
 
 Every generation is a version. Compare them in the history page, and for a version you like, use “Reuse this take's style and lyrics” to keep refining from it.
 
-> Continuation, covers, partial repainting and stem separation are not available yet.
+> Continuation, partial repainting and stem separation are not available yet; for covers, see “YuE2 melody score and covers” above (coming in the next release).

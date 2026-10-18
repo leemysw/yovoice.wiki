@@ -11,6 +11,7 @@ Open an issue in [Issues](https://github.com/leemysw/yovoice/issues) and include
 - The model and precision you used
 - Steps to reproduce, actual result and expected result
 - Logs: Settings › General › Diagnostics › “Open log folder”. Before posting, check for paths or other details you don't want to make public
+- From the next release, you can simply click “Export diagnostics” in Settings › Logs and attach that one file.
 
 ## Help especially wanted: testing on real Windows machines
 

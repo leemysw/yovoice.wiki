@@ -19,6 +19,7 @@ AI 写完后，点「应用」替换当前内容，或「放弃」。
 | Kimi Code、智谱 GLM Coding Plan、百炼 Token Plan、MiniMax Token Plan、火山方舟 Coding Plan | 编程套餐，需要套餐专用密钥，地址和按量 API 不同 |
 | OrcaRouter | 不用复制密钥：点「免费连接 OrcaRouter」，在浏览器登录并同意授权即可，默认使用免费模型 |
 | Ollama、LM Studio | 运行在本机的模型，通常不需要密钥 |
+| ChatGPT (Codex)（下一版本起） | 用 ChatGPT 订阅额度：先安装官方 [Codex CLI](https://github.com/openai/codex)，在设置里点「用 ChatGPT 登录」，浏览器中完成后点「检测」。yovoice 不读取也不保存登录凭证，请求比 API 调用慢几秒，并计入订阅用量 |
 | 自定义 | 任何兼容 OpenAI Chat Completions、OpenAI Responses 或 Anthropic Messages 协议的服务 |
 
 填写模型名，或「同步模型列表」后点选。点「添加服务」保存，再点「测试」，检查地址、密钥和模型是否可用。已保存的密钥可以「更换密钥」或「清除密钥」。
@@ -53,6 +54,7 @@ AI 写完后，点「应用」替换当前内容，或「放弃」。
 在「设置 › 常规 › 本机接口」打开后，yovoice 会在 `http://127.0.0.1:8080`（端口可改，1024–65535）提供 HTTP 和 MCP 接口。开启状态会被记住，以后应用启动时自动开启。
 
 - HTTP 接口在 `/v1`，MCP 在 `/mcp`。
+- 交互式 API 文档（下一版本起）：在浏览器打开 `http://127.0.0.1:8080/docs/` 查看所有接口，填入访问令牌后可以直接试调用。
 - 请求头带上 `Authorization: Bearer <访问令牌>`。令牌在设置页复制，重置后旧令牌立即失效。
 - 只监听 `127.0.0.1`，局域网里的其他设备访问不到。
 - 和桌面应用共用推理引擎：应用正在生成或下载时，生成和上传请求会返回 409（繁忙），稍后重试即可；查询状态、模型和音色不受影响。

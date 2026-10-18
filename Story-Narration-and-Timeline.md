@@ -13,6 +13,17 @@ After choosing New project › Story narration, use “Import subtitles”. You 
 
 > TXT and Markdown can also be imported with “Import a file to voice”, but they create a regular speech generation project and are not split into multi-character lines. See [[Speech Generation|Speech-Generation]].
 
+### Import a whole novel (coming in the next release)
+
+For audiobooks, you can import an entire novel: click “Import book” in the story narration page header.
+
+1. Choose a TXT, Markdown or EPUB file (text up to 16 MB, EPUB up to 32 MB; DRM-protected EPUBs can't be read) and tick the chapters you want to voice.
+2. In “Cast roles and voices”, review the narrator and the detected characters. yovoice splits narration from dialogue using quotation marks and phrases like “X said”, identifies speakers, and picks voices from your sound library automatically; you can preview and change each one.
+3. With an [[AI service|AI-Services-and-Local-API]] set up, click “Cast with AI” to fill in speakers for unattributed dialogue and cast voices by each character's gender, age and traits.
+4. Click “Create N projects”: each chapter becomes a story narration project, and chapters longer than one project allows are split into parts automatically.
+
+Automatic detection is only a starting point; you can still change the speaker line by line afterwards.
+
 ## Assign speakers
 
 - Click “Speaker settings” to manage the characters in this project. New projects start with one “Narrator”; use “Add speaker” to add more (up to 100).
@@ -66,4 +77,5 @@ When previewing, use “Play selection”, or “Play with context” to check t
 ## Export
 
 - **Export timeline**: WAV · 24 kHz · mono, up to 1 hour. “Export scope” can be all tracks, the selected range, a single track, or only one speaker's lines (handy for delivering radio dramas per character). You'll be warned if peaks exceed 0 dBFS; turning on “Prevent clipping” is recommended.
+- **Export subtitles** (coming in the next release): in “Export timeline”, set the format to “SRT subtitles” or “WebVTT subtitles”. Each voiced clip becomes one subtitle, timed by the clip's actual position on the timeline (including trims). The export scope works the same way — all tracks, selected range, a single track or one speaker — and you can tick “Include speaker names”. Handy for adding subtitles that match the audio to a video.
 - **Export project** (desktop app only): choose “Export project” in the Edit menu to bundle the lines, timeline, audio used, voices and characters into a `.yovoice` file, for backup or to continue on another computer. Open it with “Import project” in the New menu. Each project can be up to 500 MB; back up long works chapter by chapter.

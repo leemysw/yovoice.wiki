@@ -53,6 +53,8 @@ When the disk is full, content can't be saved and yovoice will tell you. Free up
 
 When something goes wrong, logs help pin down the cause: in Settings › General › Diagnostics, click “Open log folder”.
 
+**Logs page** (coming in the next release): Settings › Logs shows the logs right in the app. Filter by level, module, time range and keyword, and open an entry for full details. When reporting a problem, click “Export diagnostics” and attach the file to your issue. Logs record only actions, IDs, timings and errors — never your text, lyrics or keys — and your home folder appears as `~`.
+
 | Log file | What it records |
 | --- | --- |
 | `host.log` | Window app: startup, exit, saving (Windows only) |
