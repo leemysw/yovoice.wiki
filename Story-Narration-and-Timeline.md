@@ -56,7 +56,7 @@ The timeline supports up to 32 tracks, 2000 clips and 24 hours in total. Common 
 | Even out character volumes | “Balance role levels” |
 | Align precisely | Turn on “Snap” |
 
-> To use a “Music generation” or “Score” result as background music, first export that version as audio in its project, then upload it to the timeline.
+> To use a “Music generation” or “Score generation” result as background music, first export that version as audio in its project, then upload it to the timeline.
 
 When previewing, use “Play selection”, or “Play with context” to check that it flows with what comes before and after.
 

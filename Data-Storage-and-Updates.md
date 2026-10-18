@@ -36,10 +36,29 @@ The new location can't be inside the app's install directory or inside the curre
 
 If the data directory is on an external drive that isn't connected, yovoice warns you at startup. Connect the drive and click “Retry”; if you're sure you no longer need the original data, choose “Create Empty Folder” in the dialog to start with empty data.
 
+## Assets page (coming in the next release)
+
+The “Assets” page in the sidebar lists every generated file in one place:
+
+| Type | What it holds |
+| --- | --- |
+| Generated audio | Versions from speech, music and score generation |
+| Narration clips | Line-by-line clips generated in story narration |
+| Reference audio | Reference recordings in the sound library |
+| Timeline media | Audio uploaded to a timeline |
+| Images | Images generated through ChatGPT (Codex) |
+
+- The top shows the total count and space used, and “Storage settings” at the top right jumps to the storage settings. “By type” shows how much each type uses; click one to show only that type.
+- Filter by type, project or usage (In use / Not in use), search by name, project or character, and click a column header to sort.
+- Play audio and preview images directly; the project name jumps back to that project.
+- Select several items and choose “Delete selected”. The space to be freed is shown first, and deletion can't be undone.
+- Reference audio still used by a character or project is not deleted; choose “See why” to see what was skipped. Remove timeline media from the timeline of its project.
+- Items whose file is no longer on disk are marked “File missing”.
+
 ## Freeing up space
 
 - **Models**: use “Remove model” in Settings › Models. Models downloaded by the app are deleted along with their files; models detected from a folder you specified are only unregistered, and their files are kept.
-- **Versions and reference audio**: delete them on the history page or in the sound library; the sound library supports bulk deletion.
+- **Versions and reference audio**: delete them on the history page or in the sound library; the sound library supports bulk deletion. From the next release you can also filter and bulk-delete them on the “Assets” page — starting with “Not in use” items is the quickest way.
 - **Clean residuals**: “Clean residuals” in Settings › General › Storage reclaims orphaned files and leftover versions that haven't been referenced for more than 24 hours.
 
 When the disk is full, content can't be saved and yovoice will tell you. Free up space or move the data directory, then try again.

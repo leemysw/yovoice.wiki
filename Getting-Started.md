@@ -19,7 +19,7 @@ Click “New project” at the top of the sidebar and choose a type:
 | Speech generation | Turn a piece of text into speech, generate it repeatedly, and pick the best take |
 | Story narration | Import subtitles or enter lines one by one, voice multiple characters line by line, and edit on a timeline |
 | Music generation | Write a style and lyrics to generate a song or instrumental |
-| Score | Import MIDI or sheet music and render a soundtrack |
+| Score generation | Import MIDI or sheet music and render a soundtrack; under the “Score generation” tab of the sidebar's “Music generation” page |
 
 The same menu also has:
 

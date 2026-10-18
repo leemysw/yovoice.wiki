@@ -10,6 +10,8 @@
 
 YuE2 weights are for non-commercial use only.
 
+The “Music generation” page in the sidebar has two tabs at the top: “Music generation” lists song projects and “Score generation” lists soundtracks rendered from a score — see [[Score Generation|Score-Generation]].
+
 ## Write the style (required)
 
 The style is a description plus a few tags, 1–512 characters, for example:
