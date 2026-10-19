@@ -13,7 +13,7 @@ After choosing New project › Story narration, use “Import subtitles”. You 
 
 > TXT and Markdown can also be imported with “Import a file to voice”, but they create a regular speech generation project and are not split into multi-character lines. See [[Speech Generation|Speech-Generation]].
 
-### Import a whole novel (coming in the next release)
+### Import a whole novel (since v0.3.0)
 
 For audiobooks, you can import an entire novel: click “Import book” in the story narration page header.
 
@@ -77,5 +77,5 @@ When previewing, use “Play selection”, or “Play with context” to check t
 ## Export
 
 - **Export timeline**: WAV · 24 kHz · mono, up to 1 hour. “Export scope” can be all tracks, the selected range, a single track, or only one speaker's lines (handy for delivering radio dramas per character). You'll be warned if peaks exceed 0 dBFS; turning on “Prevent clipping” is recommended.
-- **Export subtitles** (coming in the next release): in “Export timeline”, set the format to “SRT subtitles” or “WebVTT subtitles”. Each voiced clip becomes one subtitle, timed by the clip's actual position on the timeline (including trims). The export scope works the same way — all tracks, selected range, a single track or one speaker — and you can tick “Include speaker names”. Handy for adding subtitles that match the audio to a video.
+- **Export subtitles** (since v0.3.0): in “Export timeline”, set the format to “SRT subtitles” or “WebVTT subtitles”. Each voiced clip becomes one subtitle, timed by the clip's actual position on the timeline (including trims). The export scope works the same way — all tracks, selected range, a single track or one speaker — and you can tick “Include speaker names”. Handy for adding subtitles that match the audio to a video.
 - **Export project** (desktop app only): choose “Export project” in the Edit menu to bundle the lines, timeline, audio used, voices and characters into a `.yovoice` file, for backup or to continue on another computer. Open it with “Import project” in the New menu. Each project can be up to 500 MB; back up long works chapter by chapter.

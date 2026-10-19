@@ -1,6 +1,6 @@
 “Score generation” writes music as a score: each track is one instrument, notes are recorded by bar and beat, and the result is rendered to audio with a General MIDI sound font.
 
-Score projects live on the “Music generation” page in the sidebar: switch to the “Score generation” tab at the top to see them all. From the next release, the former “Score” is renamed “Score generation” and no longer has its own sidebar entry; while a score project is open, “Music generation” is highlighted in the sidebar.
+Score projects live on the “Music generation” page in the sidebar: switch to the “Score generation” tab at the top to see them all. Since v0.3.0, the former “Score” is renamed “Score generation” and no longer has its own sidebar entry; while a score project is open, “Music generation” is highlighted in the sidebar.
 
 ## How it differs from “Music generation”
 
@@ -30,7 +30,7 @@ Switch between them under “Sound font” in the Score panel on the right to co
 
 1. **Use example**: background music for a tech explainer video, a quick way to hear what it sounds like.
 2. **Import MIDI or score**: supports `.mid`, `.midi` (standard type 0 or 1) and score `.json`. After a MIDI import every track's role is “Other”; change them to “Melody”, “Bass”, “Drums” and so on to match the instruments for better mix levels.
-3. **Let AI write it**: with [[AI services|AI-Services-and-Local-API]] configured, describe what you need in the input bar at the top of the editor, choose a “Length” (30 seconds to 10 minutes) and click “Compose”. When it's done, click “Apply” to replace the current arrangement. You can also have agents such as Claude or Codex write JSON following the [score format](https://github.com/leemysw/yovoice/blob/main/docs/score.md#format) and import it.
+3. **Let Ocho write it**: with [[AI services|AI-Services-and-Local-API]] configured, press ⌘J (Ctrl+J on Windows) to open the [Ocho assistant](AI-Services-and-Local-API#ocho-assistant) and describe the music you need, for example “Create a score project with a two-minute upbeat piano piece”, or, with a score project open, “Change the current score to a minor key”. Ocho writes the score straight into the project and fixes it itself if it fails validation; to change it, just keep talking. Since v0.3.0 the editor no longer has its own “Compose” input bar. You can also have agents such as Claude or Codex write JSON following the [score format](https://github.com/leemysw/yovoice/blob/main/docs/score.md#format) and import it.
 
 ## Adjust and render
 

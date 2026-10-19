@@ -32,13 +32,13 @@ See the actual location and a breakdown of disk usage in Settings › General �
 
 The new location can't be inside the app's install directory or inside the current data directory.
 
-**Models only**: models take up the most space and can be stored on a larger drive on their own. In Settings › Models › Model save location, click “Change location”.
+**Models only**: models take up the most space and can be stored on a larger drive on their own. Under “Model save location” in Settings › Voice models or Settings › Music models, click “Change location”; both pages share the same location.
 
 If the data directory is on an external drive that isn't connected, yovoice warns you at startup. Connect the drive and click “Retry”; if you're sure you no longer need the original data, choose “Create Empty Folder” in the dialog to start with empty data.
 
-## Assets page (coming in the next release)
+## Assets page (since v0.3.0)
 
-The “Assets” page in the sidebar lists every generated file in one place:
+Settings › Assets lists every generated file in one place:
 
 | Type | What it holds |
 | --- | --- |
@@ -48,8 +48,7 @@ The “Assets” page in the sidebar lists every generated file in one place:
 | Timeline media | Audio uploaded to a timeline |
 | Images | Images generated through ChatGPT (Codex) |
 
-- The top shows the total count and space used, and “Storage settings” at the top right jumps to the storage settings. “By type” shows how much each type uses; click one to show only that type.
-- Filter by type, project or usage (In use / Not in use), search by name, project or character, and click a column header to sort.
+- A one-row toolbar at the top shows the total count and space used. Filter by type, project or usage (In use / Not in use), search by name, project or character, and click a column header to sort.
 - Play audio and preview images directly; the project name jumps back to that project.
 - Select several items and choose “Delete selected”. The space to be freed is shown first, and deletion can't be undone.
 - Reference audio still used by a character or project is not deleted; choose “See why” to see what was skipped. Remove timeline media from the timeline of its project.
@@ -57,8 +56,8 @@ The “Assets” page in the sidebar lists every generated file in one place:
 
 ## Freeing up space
 
-- **Models**: use “Remove model” in Settings › Models. Models downloaded by the app are deleted along with their files; models detected from a folder you specified are only unregistered, and their files are kept.
-- **Versions and reference audio**: delete them on the history page or in the sound library; the sound library supports bulk deletion. From the next release you can also filter and bulk-delete them on the “Assets” page — starting with “Not in use” items is the quickest way.
+- **Models**: use “Remove model” in Settings › Voice models or Settings › Music models. Models downloaded by the app are deleted along with their files; models detected from a folder you specified are only unregistered, and their files are kept.
+- **Versions and reference audio**: delete them on the history page or in the sound library; the sound library supports bulk deletion. You can also filter and bulk-delete them in Settings › Assets — starting with “Not in use” items is the quickest way.
 - **Clean residuals**: “Clean residuals” in Settings › General › Storage reclaims orphaned files and leftover versions that haven't been referenced for more than 24 hours.
 
 When the disk is full, content can't be saved and yovoice will tell you. Free up space or move the data directory, then try again.
@@ -70,9 +69,9 @@ When the disk is full, content can't be saved and yovoice will tell you. Free up
 
 ## Logs
 
-When something goes wrong, logs help pin down the cause: in Settings › General › Diagnostics, click “Open log folder”.
+When something goes wrong, logs help pin down the cause: in Settings › General › Diagnostics, click “Open log folder”, or “View logs” to go straight to the Logs page.
 
-**Logs page** (coming in the next release): Settings › Logs shows the logs right in the app. Filter by level, module, time range and keyword, and open an entry for full details. When reporting a problem, click “Export diagnostics” and attach the file to your issue. Logs record only actions, IDs, timings and errors — never your text, lyrics or keys — and your home folder appears as `~`.
+**Logs page** (since v0.3.0): Settings › Logs shows the logs right in the app. Filter by level, module, time range and keyword, and open an entry for full details. When reporting a problem, click “Export diagnostics” and attach the file to your issue. Logs record only actions, IDs, timings and errors — never your text, lyrics or keys — and your home folder appears as `~`.
 
 | Log file | What it records |
 | --- | --- |

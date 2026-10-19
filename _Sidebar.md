@@ -10,6 +10,7 @@
 - [[音乐生成]]
 - [[编曲生成]]
 - [[AI 服务与本机接口|AI-服务与本机接口]]
+  - [Ocho 助手](AI-服务与本机接口#ocho-助手)
 - [[数据存储与更新]]
 - [[常见问题]]
 - [[参与贡献]]
@@ -24,6 +25,7 @@
 - [[Music Generation|Music-Generation]]
 - [[Score Generation|Score-Generation]]
 - [[AI Services and Local API|AI-Services-and-Local-API]]
+  - [Ocho assistant](AI-Services-and-Local-API#ocho-assistant)
 - [[Data, Storage and Updates|Data-Storage-and-Updates]]
 - [[FAQ]]
 - [[Contributing]]

@@ -23,12 +23,12 @@ The music models (ACE-Step 1.5, YuE2) and Breeze TTS 2 need audio.cpp v0.9.1 or 
 Choose “Back Up and Quit” to save the current project to a file, then attach the log folder to an issue.
 
 **How do I change the interface language?**
-Settings › General › Interface language. The change applies immediately, no restart needed. Starting with the next release, 12 interface languages are supported and the first launch picks one based on your system language; v0.2.1 and earlier only have Simplified Chinese and English.
+Settings › General › Interface language. The change applies immediately, no restart needed. Since v0.3.0, 12 interface languages are supported and the first launch picks one based on your system language; v0.2.1 and earlier only have Simplified Chinese and English.
 
 ## Downloads
 
 **Model downloads are slow or failing?**
-- In Settings › Models › Download source, switch between ModelScope, Hugging Face and HF Mirror and pick whichever is fastest on your network;
+- Under “Download source” in Settings › Voice models (or Music models), switch between ModelScope, Hugging Face and HF Mirror and pick whichever is fastest on your network;
 - If needed, set a proxy in Settings › General › Network proxy (HTTP, HTTPS and SOCKS5 are supported);
 - Downloads can resume: after a failure, click “Resume download” instead of starting over.
 
@@ -45,7 +45,7 @@ No. Only the model packages listed in the app or CLI can be downloaded and used.
 
 **Generation fails?**
 The most common cause is running out of VRAM or RAM. You can:
-- Use a lower precision (e.g. Q8 instead of BF16), or a smaller model;
+- Use a lower precision (e.g. Q8 instead of BF16), or a smaller model. Settings › Voice models and Settings › Music models list one row per model; switch the precision there to download that version;
 - Close other programs that use the GPU;
 - On Apple Silicon machines with 8 GB of memory, start with small models such as Kokoro or Qwen3-TTS 0.6B;
 - If it still fails, check `engine.log` and attach it to an issue.

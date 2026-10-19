@@ -8,7 +8,7 @@ The first time you open yovoice, a sample project, “Morning narration”, is a
 - **Install the engine**: every installer already includes the inference engine ([audio.cpp](https://github.com/0xShug0/audio.cpp)), so this item is usually done from the start. It only appears when a model needs a newer runtime or you changed the compute device in Settings; just click “Install” or “Update”.
 - **Choose a voice**: cloning models such as IndexTTS need a reference audio clip. Click “Choose reference audio” to add one; see [[Voice Cloning and Design|Voice-Cloning-and-Design]]. Kokoro uses built-in voices, so you can skip this step.
 
-> If downloads are slow, switch between ModelScope, Hugging Face or HF Mirror in Settings › Models › Download source, or set a proxy in Settings › General › Network proxy.
+> If downloads are slow, switch between ModelScope, Hugging Face or HF Mirror under “Download source” in Settings › Voice models (or Music models), or set a proxy in Settings › General › Network proxy.
 
 ## 2. Create a project
 
